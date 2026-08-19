@@ -129,8 +129,10 @@ Imbalanced-learn
 Random Forest
 SMOTE
 Randomized Search
+
 Estrutura do projeto
-├── tarefa_randomforest_github.py
+
+├── randomforest.py
 ├── winequality-red.csv
 └── README.md
 Objetivo do projeto
